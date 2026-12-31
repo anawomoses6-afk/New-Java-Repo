@@ -1,4 +1,12 @@
 package goodFriends;
 
-public class ContributionType {
+public enum ContributionType {
+
+    SECURITY ,
+    WATER ,
+    ELECTRICITY ,
+    MAINTENANCE ,
+    SANITATION ,
+    COMMUNITY_DEVELOPMENT ,
+
 }
